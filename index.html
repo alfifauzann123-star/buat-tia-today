@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bingkai untuk Nur Azizah</title>
+  <style>
+    /* Reset & font */
+    :root{
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --accent: #1e5cad;
+      --text: #c7e61c;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+                   Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,var(--bg),#eef3fb);
+      color:var(--text);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+    }
+
+    /* Bingkai (frame) */
+    .frame-wrap{
+      width:min(720px, 92%);
+      max-width:900px;
+      aspect-ratio: 16/9; /* menjaga proporsi bingkai; bisa dihapus kalau mau auto-height */
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:30px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.98));
+      border-radius:16px;
+      box-shadow: 0 8px 30px rgba(15,23,42,0.12);
+      border: 6px solid;
+      border-image: linear-gradient(45deg, #7dd3fc, #60a5fa, #3b82f6) 1;
+      position:relative;
+    }
+
+    /* Ornamen sudut (opsional) */
+    .frame-wrap::before,
+    .frame-wrap::after{
+      content:"";
+      position:absolute;
+      width:48px;
+      height:48px;
+      border-radius:8px;
+      background: linear-gradient(135deg,#ffffff55,#ffffff00);
+      box-shadow: 0 2px 8px rgba(11,20,40,0.06) inset;
+    }
+    .frame-wrap::before{ left:12px; top:12px; transform:rotate(10deg) }
+    .frame-wrap::after{ right:12px; bottom:12px; transform:rotate(-8deg) }
+
+    /* Isi teks */
+    .frame-content{
+      text-align:center;
+      padding:18px 28px;
+      border-radius:12px;
+      background: rgba(255,255,255,0.6);
+      backdrop-filter: blur(4px) saturate(120%);
+    }
+    .frame-content h1{
+      font-size:clamp(20px, 3.7vw, 36px);
+      margin-bottom:10px;
+      letter-spacing:0.2px;
+      color:var(--accent);
+    }
+    .frame-content p{
+      font-size:clamp(16px, 2.6vw, 20px);
+      color:#213547;
+      line-height:1.35;
+    }
+
+    /* mobile tweak jika hapus aspect-ratio */
+    @media (max-width:520px){
+      .frame-wrap{ padding:18px; border-radius:12px }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame-wrap" role="region" aria-label="Bingkai ucapan">
+    <div class="frame-content">
+      <h1>Hello Nur Azizah Setiawati</h1>
+      <p> Kamu sehat-sehat terus yah, malam ini makan yang enak yah sayang 
+        I love u ❤️</p>
+    </div>
+  </div>
+</body>
+</html>
